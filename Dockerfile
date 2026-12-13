@@ -1,4 +1,4 @@
-FROM ghostfolio/ghostfolio:3.104.0
+FROM ghostfolio/ghostfolio:3.105.0
 
 ARG BUILD_ARCH
 ARG BASHIO_VERSION=0.16.2
